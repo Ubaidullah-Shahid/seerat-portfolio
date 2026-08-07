@@ -134,7 +134,7 @@ export default function Home() {
     variant="outline"
     className="w-full sm:w-auto gap-2 rounded-full h-14 px-8 text-base glass-panel bg-transparent hover:bg-primary/5"
   >
-    <a href="/public/Seerat_Shahid_CV.pdf" download="/public/Seerat_Shahid_CV.pdf">
+    <a href="/Seerat_Shahid_CV.pdf" download="/Seerat_Shahid_CV.pdf">
       <Download size={18} /> Download Resume
     </a>
   </Button>
