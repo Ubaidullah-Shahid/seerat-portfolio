@@ -12,8 +12,8 @@ const projects = [
     title: "Savora — Restaurant Management System",
     category: "Full Stack",
     description: "A full-stack restaurant management system with Google OAuth 2.0 login, built with React, TypeScript, and TanStack Router on the frontend and Node.js, Express, and MongoDB on the backend. Deployed with a separate frontend/backend architecture on Vercel and Railway.",
-    video: "/portfolio/public/savora.mp4",
-    poster: "portfolio/public/savora.png",
+    video: "/savora.mp4",
+    poster: "/savora.png",
     tags: ["React", "TypeScript", "TanStack Router", "Node.js", "Express", "MongoDB", "Google OAuth 2.0"],
     repos: [
       { label: "Frontend", url: "https://github.com/Ubaidullah-Shahid/savora-frontend" },
@@ -25,8 +25,8 @@ const projects = [
     title: "AI Resume Builder",
     category: "Full Stack",
     description: "A full-stack resume builder application with AI-assisted scoring and rewrite features, built with React, TypeScript, and Vite on the frontend and Node.js, Express, and MongoDB on the backend.",
-    video: "/portfolio/public/resume-builder.mp4",
-    poster: "/portfolio/public/resume-builder.png",
+    video: "/resume-builder.mp4",
+    poster: "/resume-builder.png",
     tags: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB"],
     repos: [
       { label: "GitHub", url: "https://github.com/Ubaidullah-Shahid/resume-builder" }

@@ -17,7 +17,7 @@ const certifications = [
     title: "Pearson 302 — JavaScript Certified",
     issuer: "Pearson  •  Score: 913",
     date: "2026",
-    link: "/portfolio/public/pearson.pdf",
+    link: "/pearson.pdf",
     logo: "JS"
   },
   {
@@ -25,7 +25,7 @@ const certifications = [
     title: "Digital Marketing",
     issuer: "DigiSkills Pakistan",
     date: "2025",
-    link: "portfolio/public/digital-marketing.pdf",
+    link: "/digital-marketing.pdf",
     logo: "DM"
   },
   {
@@ -33,7 +33,7 @@ const certifications = [
     title: "Freelancing",
     issuer: "DigiSkills Pakistan",
     date: "2025",
-    link: "portfolio/public/freelancing.pdf",
+    link: "/freelancing.pdf",
     logo: "FL"
   }
 ];
